@@ -1,7 +1,7 @@
 ![Shakuro PoliteCoreData](title_image.png)
 <br><br>
 # PoliteCoreData
-![Version](https://img.shields.io/badge/version-1.9.1-blue.svg)
+![Version](https://img.shields.io/badge/version-1.9.2-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-iOS-lightgrey.svg)
 ![License MIT](https://img.shields.io/badge/license-MIT-green.svg)
 
@@ -26,13 +26,15 @@ To integrate PoliteCoreData into your Xcode project with Swift Package Manager, 
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/shakurocom/PoliteCoreData.git", from: "1.9.1")
+    .package(url: "https://github.com/shakurocom/PoliteCoreData.git", from: "1.9.2")
 ]
 ```
 
 Then add the `PoliteCoreData` product to your target and `import PoliteCoreData`.
 
-### CocoaPods
+### CocoaPods (legacy)
+
+CocoaPods is deprecated and no longer receives updates; the last version published there is 1.9.1. It is kept for existing projects — use Swift Package Manager for new integrations.
 
 To integrate PoliteCoreData into your Xcode project with CocoaPods, specify it in your `Podfile`:
 
