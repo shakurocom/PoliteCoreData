@@ -20,6 +20,18 @@ A Swift Core Data wrapper. PoliteCoreData uses Swift models instead Core Data ma
 
 ## Installation
 
+### Swift Package Manager
+
+To integrate PoliteCoreData into your Xcode project with Swift Package Manager, add it as a dependency in Xcode (File → Add Package Dependencies…) using the repository URL, or add it to your `Package.swift`:
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/shakurocom/PoliteCoreData.git", from: "1.9.1")
+]
+```
+
+Then add the `PoliteCoreData` product to your target and `import PoliteCoreData`.
+
 ### CocoaPods
 
 To integrate PoliteCoreData into your Xcode project with CocoaPods, specify it in your `Podfile`:
@@ -36,7 +48,7 @@ $ pod install
 
 ### Manually
 
-If you prefer not to use CocoaPods, you can integrate Shakuro.PoliteCoreData simply by copying it to your project.
+If you prefer not to use a dependency manager, you can integrate Shakuro.PoliteCoreData simply by copying it to your project.
 
 ## Usage
 
