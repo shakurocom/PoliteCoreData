@@ -22,7 +22,7 @@ public class LazyListDatabaseDataSource<EntityType, ResultType: ManagedEntity> w
 
     // MARK: - Public
 
-    public func performFetch() throws {
+    public func performFetch() throws { // swiftlint:disable:this cyclomatic_complexity
         try fetchedResultsController?.performFetch()
         fetchedResultsController?.didChange = { [weak self] (_, changes) in
             guard let strongSelf = self else {
@@ -89,10 +89,13 @@ public class LazyListDatabaseDataSource<EntityType, ResultType: ManagedEntity> w
     }
 
     public func dataItem(item: LazyListDataSourceItem) -> ResultType? {
-        guard let index = index(item: item) else {
+        guard let fetchedResultsControllerActual = fetchedResultsController,
+              let index = index(item: item),
+              index >= 0 && index < fetchedResultsControllerActual.numberOfItemsInSection(0)
+        else {
             return nil
         }
-        return fetchedResultsController?.item(indexPath: IndexPath(row: index, section: 0))
+        return fetchedResultsControllerActual.item(indexPath: IndexPath(row: index, section: 0))
     }
 
     public func index(item: LazyListDataSourceItem) -> Int? {
