@@ -1,7 +1,7 @@
 ![Shakuro PoliteCoreData](title_image.png)
 <br><br>
 # PoliteCoreData
-![Version](https://img.shields.io/badge/version-1.9.2-blue.svg)
+![Version](https://img.shields.io/badge/version-1.10.0-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-iOS-lightgrey.svg)
 ![License MIT](https://img.shields.io/badge/license-MIT-green.svg)
 
@@ -26,7 +26,7 @@ To integrate PoliteCoreData into your Xcode project with Swift Package Manager, 
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/shakurocom/PoliteCoreData.git", from: "1.9.2")
+    .package(url: "https://github.com/shakurocom/PoliteCoreData.git", from: "1.10.0")
 ]
 ```
 
